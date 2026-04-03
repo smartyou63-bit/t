@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>알록달록 유치찬란 구구단!</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header class="gugu-header">
+      <h1 class="bounce-text">알록달록 구구단! 🌈</h1>
+      <div class="tabs">
+        <button id="tab-study" class="tab-btn active bounce">📚 구구단 보기</button>
+        <button id="tab-game" class="tab-btn bounce">🎮 퀴즈 게임</button>
+      </div>
+    </header>
+
+    <main id="view-study" class="view active">
+      <div class="dan-selector" id="dan-selector">
+        <!-- Buttons injected by JS -->
+      </div>
+      <div class="dan-display" id="dan-display">
+        <div class="character-cheer">🐶 놀면서 배우자! 🐱</div>
+        <div class="dan-title" id="dan-title">여기를 눌러봐! 👇</div>
+        <div class="dan-list" id="dan-list"></div>
+      </div>
+    </main>
+
+    <main id="view-game" class="view">
+      <div class="score-board">
+        <span class="score-text">점수: <span id="score">0</span> 🌟</span>
+        <span class="combo-text" id="combo-text"></span>
+      </div>
+      <div class="quiz-container">
+        <div class="quiz-question" id="quiz-question">시작 버튼을 눌러줘!</div>
+        <div class="quiz-options" id="quiz-options">
+          <!-- Options injected by JS -->
+        </div>
+      </div>
+      <button id="btn-start-game" class="big-btn bounce">🚀 게임 시작!</button>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
